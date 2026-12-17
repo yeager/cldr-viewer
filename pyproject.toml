@@ -21,3 +21,7 @@ Repository = "https://github.com/yeager/cldr-viewer"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.cldr-viewer.svg"]
+"share/applications" = ["data/se.danielnylander.cldr-viewer.desktop"]
