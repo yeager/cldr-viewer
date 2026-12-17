@@ -1,0 +1,12 @@
+{
+  "name": "cldr-viewer",
+  "version": "0.1.10",
+  "module": "cldr_viewer",
+  "python_path": "src",
+  "entry": "cldr_viewer.main:main",
+  "icon": "se.danielnylander.cldr-viewer",
+  "description": "GTK4/Adwaita app to visualize Unicode CLDR locale data completeness",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
